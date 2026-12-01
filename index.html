@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" data-theme="dark" class="is-loading">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Saad Bin Faisal | GIS Analyst, Web Developer &amp; Data Analyst</title>
+  <meta name="description" content="Portfolio of Saad Bin Faisal, a GIS graduate from Lahore working at the intersection of software development, data engineering and geospatial technologies." />
+  <meta name="theme-color" content="#0b1011" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Saad Bin Faisal | Code, Data &amp; Geography" />
+  <meta property="og:description" content="GIS graduate building web applications, structured data pipelines and geospatial analysis. Projects, research and contact." />
+  <meta property="og:image" content="./og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      // Never let the browser restore the previous scroll position on reload.
+      try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch (e) {}
+      window.scrollTo(0, 0);
+      // Always start from the homepage, even if the URL had a path or hash.
+      if (location.pathname !== '/' || location.hash) history.replaceState(null, '', '/');
+    })();
+    (function () {
+      var t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+      var m = document.querySelector('meta[name="theme-color"]');
+      if (m) m.setAttribute('content', t === 'light' ? '#f5f3ec' : '#0b1011');
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Saad Bin Faisal",
+    "jobTitle": "GIS Analyst, Web Developer and Data Analyst",
+    "email": "mailto:binfaisalsaad43@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Lahore", "addressRegion": "Punjab", "addressCountry": "PK" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of the Punjab" },
+    "knowsAbout": ["Software development", "Data engineering", "PostgreSQL", "Geographic Information Systems", "Remote sensing", "Web mapping"],
+    "sameAs": ["https://www.linkedin.com/in/saad-bin-faisal/", "https://github.com/saadbinfaisal135/"]
+  }
+  </script>
+</head>
+<body>
+  <div id="root"></div>
+  <noscript><p style="padding:2rem;font-family:sans-serif">Saad Bin Faisal: GIS Analyst, Web Developer and Data Analyst. Please enable JavaScript to view this portfolio, or email binfaisalsaad43@gmail.com.</p></noscript>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
