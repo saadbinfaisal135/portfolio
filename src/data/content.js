@@ -1,6 +1,6 @@
 // ALL TEXT AND DATA LIVES HERE. Edit this file to change the site.
 
-const img = (p) => `images/${p}`
+const img = (p) => `/images/${p}`
 
 export const profile = {
   name: 'Saad Bin Faisal',
