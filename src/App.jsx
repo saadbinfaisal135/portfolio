@@ -50,7 +50,6 @@ export default function App() {
 
   const done = useCallback(() => {
     // After the satellite mission, always land on the homepage.
-    if (loc.pathname !== '/' || loc.hash) navigate('/', { replace: true })
     setReady(true)
 
     const top = () => {
